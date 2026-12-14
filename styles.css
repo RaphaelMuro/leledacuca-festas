@@ -543,6 +543,13 @@ address {
   margin: 0;
 }
 
+.aviso {
+  margin-top: 16px !important;
+  padding-top: 14px;
+  border-top: 1px solid rgb(251 243 227 / 0.3);
+  font-weight: 700;
+}
+
 .instagram {
   color: var(--amarelo);
   font-weight: 800;
