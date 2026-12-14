@@ -344,6 +344,66 @@ summary:focus-visible {
   font-size: 20px;
 }
 
+.titulo-catalogo {
+  margin: var(--bloco) 0 32px;
+  color: var(--creme-claro);
+  text-align: center;
+}
+
+.catalogo {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.produto {
+  display: flex;
+  flex-direction: column;
+  padding: 14px 14px 20px;
+  border-radius: var(--raio);
+  background: var(--textura) var(--creme-claro);
+  box-shadow: 6px 6px 0 var(--amarelo);
+}
+
+.produto img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.produto h3 {
+  margin: 14px 4px 4px;
+  font: 800 22px/1.15 var(--titulo);
+  color: var(--roxo);
+}
+
+.produto p {
+  margin: 0 4px 16px;
+  font-size: 17px;
+}
+
+.whatsapp-produto {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  margin-top: auto;
+  border-radius: 99px;
+  background: var(--whatsapp);
+  color: var(--creme-claro);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.whatsapp-produto:hover {
+  background: #157a3c;
+}
+
 .fotos-espaco {
   display: grid;
   grid-template-columns: 1.6fr 1fr;
@@ -538,6 +598,23 @@ address {
 
   .avaliacoes {
     grid-template-columns: 1fr;
+  }
+
+  .catalogo {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .produto {
+    padding: 10px 10px 14px;
+  }
+
+  .produto h3 {
+    font-size: 18px;
+  }
+
+  .produto p {
+    font-size: 15px;
   }
 
   .fotos-espaco {
